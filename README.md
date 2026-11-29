@@ -32,13 +32,3 @@ My core strengths are frontend architecture, large-scale Angular-to-React modern
   <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
   <img width="100%" alt="Technical stack: TypeScript, JavaScript, Python, C, C++, React, Next.js, Angular, RxJS, REST, GraphQL, Sass/SCSS, Node.js, Express.js, FastAPI, MongoDB, Docker, Playwright" src="./assets/tech-stack-light.svg" />
 </picture>
-
----
-
-## Let's Connect
-
-Open to conversations about forward deployed engineering, frontend architecture, React & TypeScript, and AI-assisted development.
-
-<br />
-
-<sub><em>"Ship it, then make it fast — but never ship what you wouldn't review."</em></sub>
