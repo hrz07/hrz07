@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 198" width="100%" role="img" aria-label="Rashedul Islam Hridoy — Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 198" width="100%" role="img" aria-label="Rashedul Islam Hridoy — Software Engineer &amp; Forward Deployed Engineer">
   <defs>
     <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" />
@@ -64,7 +64,7 @@
 
   <!-- Left Content Column -->
   <circle cx="40" cy="36" r="3.5" fill="#0969da" />
-  <text x="52" y="40" class="eyebrow">SOFTWARE ENGINEER · DHAKA, BANGLADESH</text>
+  <text x="52" y="40" class="eyebrow">SOFTWARE ENGINEER · FDE · DHAKA, BANGLADESH</text>
 
   <text x="36" y="84" class="name">Rashedul Islam Hridoy</text>
 
@@ -73,7 +73,7 @@
   <!-- Metadata Chips -->
   <g>
     <rect x="36" y="138" width="166" height="28" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
-    <text x="119" y="156" text-anchor="middle" class="tag-text">3+ Years Experience</text>
+    <text x="119" y="156" text-anchor="middle" class="tag-text">4+ Years Experience</text>
 
     <rect x="212" y="138" width="198" height="28" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
     <text x="311" y="156" text-anchor="middle" class="tag-text">SELISE Digital Platforms</text>

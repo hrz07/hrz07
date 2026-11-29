@@ -1,12 +1,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img width="100%" alt="Rashedul Islam Hridoy — Software Engineer · Frontend Architecture · React & TypeScript" src="./assets/hero-light.svg" />
+  <img width="100%" alt="Rashedul Islam Hridoy — Software Engineer & Forward Deployed Engineer · Frontend Architecture · React & TypeScript" src="./assets/hero-light.svg" />
 </picture>
 
 <br />
 
-Software Engineer with **3+ years of experience** building scalable web applications in **React** and **TypeScript**. I focus on frontend architecture, production Angular-to-React migrations, streaming AI interfaces, and disciplined AI-assisted engineering.
+Software Engineer and **Forward Deployed Engineer** with **4+ years of experience** building production-grade web applications in **React** and **TypeScript**. I work closely with clients and stakeholders to turn complex business requirements into reliable, well-architected software, owning delivery from discovery and technical design through to production rollout.
+
+My core strengths are frontend architecture, large-scale Angular-to-React modernization, high-performance AI interfaces, and AI-assisted engineering grounded in rigorous code review.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/hridoooy)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rashedul.islam.hridoy2022@gmail.com)
@@ -14,12 +16,13 @@ Software Engineer with **3+ years of experience** building scalable web applicat
 
 ---
 
-## What I Do
+## Core Expertise
 
-- **Frontend architecture** — scalable React + TypeScript applications built on modular components, custom hooks, and clear state boundaries.
-- **Framework migrations** — moving complex production workflows from Angular to React without disrupting users.
-- **Streaming AI interfaces** — chat workspaces that stay smooth across long threads and high-frequency token streaming.
-- **AI-assisted engineering** — using agents to plan and accelerate delivery, with rigorous review before anything ships.
+- **Forward Deployed Engineering** — Partnering directly with client teams to understand their workflows, translate business needs into technical solutions, and deliver tailored software from prototype to production.
+- **Frontend Architecture** — Designing scalable React and TypeScript codebases built on modular component systems, reusable hooks, and predictable state management.
+- **Legacy Modernization** — Leading incremental Angular-to-React migrations of complex enterprise workflows while maintaining production stability.
+- **AI Product Interfaces** — Engineering responsive chat and real-time streaming experiences that perform reliably across long sessions and high-frequency token output.
+- **AI-Augmented Delivery** — Leveraging AI agents for planning, migration, and dependency analysis to accelerate delivery, backed by strict review and engineering standards.
 
 ---
 
@@ -28,8 +31,8 @@ Software Engineer with **3+ years of experience** building scalable web applicat
 **Languages**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,cpp,html,css&theme=dark" />
-  <img alt="TypeScript, JavaScript, Python, C++, HTML, CSS" src="https://skillicons.dev/icons?i=ts,js,python,cpp,html,css&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,cpp,c,html,css&theme=dark" />
+  <img alt="TypeScript, JavaScript (ES6+), Python, C++, C, HTML5, CSS3" src="https://skillicons.dev/icons?i=ts,js,python,cpp,c,html,css&theme=light" />
 </picture>
 
 **Frontend**
@@ -39,34 +42,47 @@ Software Engineer with **3+ years of experience** building scalable web applicat
   <img alt="React, Next.js, Angular, RxJS" src="https://skillicons.dev/icons?i=react,nextjs,angular,rxjs&theme=light" />
 </picture>
 
-**Styling & UI**
+`React Native`
+
+**State & Data**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=graphql&theme=dark" />
+  <img alt="GraphQL" src="https://skillicons.dev/icons?i=graphql&theme=light" />
+</picture>
+
+`TanStack Query` `Zustand` `React Hook Form` `REST APIs`
+
+**UI & Styling**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind,materialui,bootstrap&theme=dark" />
   <img alt="Tailwind CSS, Material UI, Bootstrap" src="https://skillicons.dev/icons?i=tailwind,materialui,bootstrap&theme=light" />
 </picture>
 
-**Backend & Data**
+`shadcn/ui` `Ant Design`
+
+**Backend & Database**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,postgres,mongodb&theme=dark" />
-  <img alt="Node.js, NestJS, Express, GraphQL, PostgreSQL, MongoDB" src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,postgres,mongodb&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb&theme=dark" />
+  <img alt="Node.js, NestJS, Express, PostgreSQL, MongoDB" src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb&theme=light" />
 </picture>
 
-**Tooling & Testing**
+**AI, Testing & Tooling**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,jest,git,postman,vscode&theme=dark" />
-  <img alt="Docker, Jest, Git, Postman, VS Code" src="https://skillicons.dev/icons?i=docker,jest,git,postman,vscode&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,jest,git,postman&theme=dark" />
+  <img alt="Docker, Jest, Git, Postman" src="https://skillicons.dev/icons?i=docker,jest,git,postman&theme=light" />
 </picture>
 
-<sub><b>Also:</b> TanStack Query · Zustand · React Hook Form · React Native · shadcn/ui · Ant Design · Playwright · Cursor</sub>
+`Playwright` `Cursor` `Antigravity` `OpenCode`
 
 ---
 
 ## Let's Connect
 
-Open to conversations about frontend architecture, React & TypeScript engineering, and AI-assisted development.
+Open to conversations about forward deployed engineering, frontend architecture, React & TypeScript, and AI-assisted development.
 
 <br />
 
