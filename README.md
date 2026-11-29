@@ -6,70 +6,67 @@
 
 <br />
 
-Software Engineer with **3+ years of experience** building scalable web applications in **React** and **TypeScript**. Focused on frontend architecture, production Angular-to-React migrations, streaming AI interfaces, and disciplined AI-assisted engineering.
+Software Engineer with **3+ years of experience** building scalable web applications in **React** and **TypeScript**. I focus on frontend architecture, production Angular-to-React migrations, streaming AI interfaces, and disciplined AI-assisted engineering.
 
-**[LinkedIn](https://linkedin.com/in/hridoooy)** &nbsp;·&nbsp; **[Email](mailto:rashedul.islam.hridoy2022@gmail.com)** &nbsp;·&nbsp; **[Work GitHub (@selisehridoy)](https://github.com/selisehridoy)**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/hridoooy)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rashedul.islam.hridoy2022@gmail.com)
+[![Work GitHub](https://img.shields.io/badge/Work_GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/selisehridoy)
 
 ---
 
-## Experience
+## What I Do
 
-### Software Engineer · SELISE Digital Platforms
-<sub>March 2023 — Present</sub>
-
-**RIQS** &nbsp;·&nbsp; `React` `TypeScript` `TanStack Query` `Zustand` `Material UI`
-
-- Migrated legacy Angular components and complex workflows to React with TypeScript, custom hooks, and modular component architecture.
-- Leveraged AI agents to automate repetitive migration work, draft implementation plans, and surface hidden cross-module dependencies — accelerating delivery timelines.
-- Reviewed and refactored AI-generated code prior to merge to uphold rendering performance, maintainability, and engineering standards.
-- Partnered with engineers to debug migration edge cases and validate end-to-end platform behavior.
-
-**EagleGPT** &nbsp;·&nbsp; `React` `TanStack Query` `Zustand` `Tailwind CSS`
-
-- Built a responsive AI chat workspace engineered to remain smooth across long conversation threads and high-frequency token streaming.
-- Optimized component rendering and granular state updates to preserve UI responsiveness under heavy conversation load.
-- Implemented resilient client-side data fetching, caching, and state synchronization over REST APIs.
-- Collaborated across design, backend, LLM, and product teams to ship core user-facing features.
-
-**CLM — Construction Management System** &nbsp;·&nbsp; `Angular` `RxJS` `Material UI`
-
-- Built reusable, modular UI components that improved maintainability and accelerated team delivery.
-- Integrated REST and GraphQL APIs with reactive client-side data fetching and state management.
-- Diagnosed and resolved complex frontend issues across production and development environments.
-
-<br />
-
-### Frontend Developer Intern · iBOS
-<sub>October 2022 — February 2023</sub>
-
-**Managerium** &nbsp;·&nbsp; `React` `Ant Design` `JavaScript` `HTML5` `CSS3`
-
-- Developed responsive interfaces with React, JavaScript, HTML5, and CSS3, translating UI/UX specifications into reusable, accessible components.
-- Integrated frontend views with REST APIs to render dynamic business data.
-- Collaborated with senior engineers to ship new modules and refine existing workflows.
+- **Frontend architecture** — scalable React + TypeScript applications built on modular components, custom hooks, and clear state boundaries.
+- **Framework migrations** — moving complex production workflows from Angular to React without disrupting users.
+- **Streaming AI interfaces** — chat workspaces that stay smooth across long threads and high-frequency token streaming.
+- **AI-assisted engineering** — using agents to plan and accelerate delivery, with rigorous review before anything ships.
 
 ---
 
 ## Technical Stack
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | `TypeScript` `JavaScript (ES6+)` `Python` `C++` `C` `HTML5` `CSS3` |
-| **Frontend** | `React` `Next.js` `React Native` `Angular` `RxJS` |
-| **State & Data** | `TanStack Query` `Zustand` `React Hook Form` `REST APIs` `GraphQL` |
-| **UI & Styling** | `Tailwind CSS` `Material UI` `shadcn/ui` `Ant Design` `Bootstrap` |
-| **Backend & DB** | `Node.js` `NestJS` `Express` `PostgreSQL` `MongoDB` |
-| **AI & Tooling** | `Cursor` `Antigravity` `OpenCode` `Docker` `Playwright` `Jest` `Git` `Postman` |
+**Languages**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,cpp,html,css&theme=dark" />
+  <img alt="TypeScript, JavaScript, Python, C++, HTML, CSS" src="https://skillicons.dev/icons?i=ts,js,python,cpp,html,css&theme=light" />
+</picture>
+
+**Frontend**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,angular,rxjs&theme=dark" />
+  <img alt="React, Next.js, Angular, RxJS" src="https://skillicons.dev/icons?i=react,nextjs,angular,rxjs&theme=light" />
+</picture>
+
+**Styling & UI**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind,materialui,bootstrap&theme=dark" />
+  <img alt="Tailwind CSS, Material UI, Bootstrap" src="https://skillicons.dev/icons?i=tailwind,materialui,bootstrap&theme=light" />
+</picture>
+
+**Backend & Data**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,postgres,mongodb&theme=dark" />
+  <img alt="Node.js, NestJS, Express, GraphQL, PostgreSQL, MongoDB" src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,postgres,mongodb&theme=light" />
+</picture>
+
+**Tooling & Testing**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,jest,git,postman,vscode&theme=dark" />
+  <img alt="Docker, Jest, Git, Postman, VS Code" src="https://skillicons.dev/icons?i=docker,jest,git,postman,vscode&theme=light" />
+</picture>
+
+<sub><b>Also:</b> TanStack Query · Zustand · React Hook Form · React Native · shadcn/ui · Ant Design · Playwright · Cursor</sub>
 
 ---
 
-## Connect
+## Let's Connect
 
-Open to connecting on frontend architecture, React & TypeScript engineering, and AI-assisted development workflows.
-
-- **LinkedIn** — [linkedin.com/in/hridoooy](https://linkedin.com/in/hridoooy)
-- **Email** — [rashedul.islam.hridoy2022@gmail.com](mailto:rashedul.islam.hridoy2022@gmail.com)
-- **Work GitHub** — [github.com/selisehridoy](https://github.com/selisehridoy)
+Open to conversations about frontend architecture, React & TypeScript engineering, and AI-assisted development.
 
 <br />
 
