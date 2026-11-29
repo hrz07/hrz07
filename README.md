@@ -31,52 +31,51 @@ My core strengths are frontend architecture, large-scale Angular-to-React modern
 **Languages**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,cpp,c,html,css&theme=dark" />
-  <img alt="TypeScript, JavaScript (ES6+), Python, C++, C, HTML5, CSS3" src="https://skillicons.dev/icons?i=ts,js,python,cpp,c,html,css&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/languages-dark.svg" />
+  <img alt="TypeScript, JavaScript (ES6+), Python, C, C++, HTML5, CSS3" src="./assets/stack/languages-light.svg" />
 </picture>
 
 **Frontend**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,angular,rxjs&theme=dark" />
-  <img alt="React, Next.js, Angular, RxJS" src="https://skillicons.dev/icons?i=react,nextjs,angular,rxjs&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/frontend-dark.svg" />
+  <img alt="React.js, Next.js, Angular, RxJS" src="./assets/stack/frontend-light.svg" />
 </picture>
-
-`React Native`
 
 **State & Data**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=graphql&theme=dark" />
-  <img alt="GraphQL" src="https://skillicons.dev/icons?i=graphql&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/state-data-dark.svg" />
+  <img alt="TanStack Query, Zustand, React Hook Form, REST, GraphQL" src="./assets/stack/state-data-light.svg" />
 </picture>
 
-`TanStack Query` `Zustand` `React Hook Form` `REST APIs`
-
-**UI & Styling**
+**Styling & UI**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind,materialui,bootstrap&theme=dark" />
-  <img alt="Tailwind CSS, Material UI, Bootstrap" src="https://skillicons.dev/icons?i=tailwind,materialui,bootstrap&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/styling-ui-dark.svg" />
+  <img alt="Material UI, Tailwind CSS, shadcn/ui, Bootstrap, Ant Design, Sass/SCSS" src="./assets/stack/styling-ui-light.svg" />
 </picture>
 
-`shadcn/ui` `Ant Design`
-
-**Backend & Database**
+**Backend & Data**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb&theme=dark" />
-  <img alt="Node.js, NestJS, Express, PostgreSQL, MongoDB" src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/backend-dark.svg" />
+  <img alt="Node.js, Express.js, MongoDB" src="./assets/stack/backend-light.svg" />
 </picture>
 
-**AI, Testing & Tooling**
+**Tools**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,jest,git,postman&theme=dark" />
-  <img alt="Docker, Jest, Git, Postman" src="https://skillicons.dev/icons?i=docker,jest,git,postman&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/tools-dark.svg" />
+  <img alt="Docker, Git, DevTools, Postman, Playwright" src="./assets/stack/tools-light.svg" />
 </picture>
 
-`Playwright` `Cursor` `Antigravity` `OpenCode`
+**AI-Assisted Development**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/ai-dev-dark.svg" />
+  <img alt="Cursor, Antigravity, OpenCode, Agentic AI Workflows" src="./assets/stack/ai-dev-light.svg" />
+</picture>
 
 ---
 
